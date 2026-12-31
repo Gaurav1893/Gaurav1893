@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Gaurav%20Gautam&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Senior%20QA%20Engineer%20%7C%20Test%20Automation%20%7C%20AI-Powered%20QA&descSize=18&descAlignY=60&animation=fadeIn" alt="Gaurav Gautam banner" width="100%"/>
 
 <a href="https://github.com/Gaurav1893">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=8%2B+Years+of+Making+Software+Reliable;Playwright+%C2%B7+Selenium+%C2%B7+Postman+%C2%B7+JMeter;Exploring+AI+Agents+%26+MCP+for+QA;Building+Quality+Software%2C+One+Test+at+a+Time" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=7%2B+Years+of+Making+Software+Reliable;Playwright+%C2%B7+Selenium+%C2%B7+Postman+%C2%B7+JMeter;Exploring+AI+Agents+%26+MCP+for+QA;Building+Quality+Software%2C+One+Test+at+a+Time" alt="Typing animation" />
 </a>
 
 <br/>
@@ -18,7 +18,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Software QA Engineer with 8+ years of experience** across manual and automated testing. I design test strategies, build automation frameworks, and work with teams to catch defects early and ship with confidence.
+I'm a **Software QA Engineer with 7+ years of experience** across manual and automated testing. I design test strategies, build automation frameworks, and work with teams to catch defects early and ship with confidence.
 
 |  |  |
 | --- | --- |
